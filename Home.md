@@ -19,3 +19,18 @@
 4. Перемещаете задачу в колонку **In Progress**.
 5. Когда заканчиваете задачу, создаете PR с изменениями в ветку **develop**. В issue задачи добавляете свой PR в блок **Linked pull requests**. Карточку задачи переносите в колонку **On review**.
 6. Когда изменения вмержены в develop, закрываете issue задачи (кнопка **Close issue** в самом низу issue).
+
+## Стэк технологий
+
+- Webpack
+- TypeScript
+- React
+- React Router
+- Redux Toolkit
+- Eslint, prettier
+- SCSS, Tailwind CSS
+- Ant Design
+- Figma (UX / UI)
+- Git, GitHub (система контроля версий)
+- GitHub Projects (совместная работа)
+- [Git convention](www.conventionalcommits.org/ru/)
