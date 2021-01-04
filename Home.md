@@ -57,12 +57,6 @@ git remote add upstream https://github.com/Rolling-Scopes-School-Team/rsclone.gi
 git remote -v
 ```
 
-5. Установить rebase по умолчанию (для проекта)
-
-```bash
-git config --local pull.rebase true
-```
-
 ## Как работать в Git
 
 1. Создаем ветку, называем по названию задачи в GitHub Projects:
